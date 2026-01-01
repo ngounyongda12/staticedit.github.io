@@ -1,0 +1,1 @@
+# staticedit.github.io
